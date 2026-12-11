@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">KinoArc</string>
+    <string name="hub_tagline">INFINITE ZOOM · ONE-HAND CINEMA</string>
+    <string name="action_pick_local_video">Local Video</string>
+    <string name="action_pick_file_video">Browse Files</string>
+    <string name="action_add_stream_url">Stream URL</string>
+    <string name="action_settings">Ergonomics &amp; PiP</string>
+    <string name="section_featured">FEATURED SHOWCASE</string>
+    <string name="section_saved_streams">SAVED STREAMS &amp; LOCAL</string>
+    <string name="section_sample_library">CURATED SAMPLE CLIPS</string>
+    <string name="empty_saved_title">No personal videos yet</string>
+    <string name="empty_saved_subtitle">Pick any local video or paste an MP4 / HLS stream URL to watch with infinite zoom and floating PiP.</string>
+    <string name="sheet_add_url_title">Add Stream URL</string>
+    <string name="sheet_add_url_hint">https://example.com/video.mp4 or .m3u8</string>
+    <string name="sheet_title_hint">Optional title</string>
+    <string name="sheet_play_and_save">Play &amp; Save</string>
+    <string name="error_invalid_url">Enter a valid http:// or https:// video URL.</string>
+    <string name="pip_in_app_label">In-App PiP</string>
+    <string name="pip_system_label">System PiP</string>
+    <string name="pip_action_play">Play</string>
+    <string name="pip_action_pause">Pause</string>
+    <string name="pip_action_rewind">Rewind 10s</string>
+    <string name="pip_action_forward">Forward 10s</string>
+    <string name="zoom_reset">Reset 1x</string>
+    <string name="hand_left">Left Hand</string>
+    <string name="hand_right">Right Hand</string>
+    <string name="controls_locked">Controls Locked</string>
+    <string name="tap_to_unlock">Tap to unlock</string>
+</resources>

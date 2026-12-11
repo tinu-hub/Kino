@@ -1,0 +1,6 @@
+{
+  "name": "KinoArc",
+  "description": "Cinema OLED video player with infinite zoom, switchable floating side thumb-arc single-hand controls, and adjustable in-app and Android system PiP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
